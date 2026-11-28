@@ -1,5 +1,16 @@
 import random
 import string
+import mysql.connector
+
+conn = mysql.connector.connect(
+    host="localhost",
+    user="root",
+    password="YOUR_MYSQL_PASSWORD",
+    database="bookvault"
+)
+
+if conn.is_connected():
+    print("Connected to MySQL!")
 from datetime import datetime
 class restro:
     def __init__(self):
